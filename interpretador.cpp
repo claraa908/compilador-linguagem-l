@@ -1,3 +1,5 @@
+#ifndef INTERPRETADOR_CPP
+#define INTERPRETADOR_CPP
 #include<iostream>
 #include<map>
 #include<unordered_map>
@@ -96,3 +98,4 @@ int run(const vector<Instrucao>& programa,
 
     }
 };
+#endif
