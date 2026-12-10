@@ -4,7 +4,7 @@
 
 using namespace std;
 
-enum class Op {INC, DEC, JMP};
+enum class Op {INC, DEC, IFD};
 
 /**
  * Estrutura da linha de comando
