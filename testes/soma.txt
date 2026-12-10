@@ -1,0 +1,11 @@
+Z_JUMP <- Z_JUMP + 1
+[A] IF X1 != 0 GOTO B
+IF Z_JUMP != 0 GOTO C
+[B] X1 <- X1 - 1
+Y <- Y + 1
+IF Z_JUMP != 0 GOTO A
+[C] IF X2 != 0 GOTO D
+IF Z_JUMP != 0 GOTO E
+[D] X2 <- X2 - 1
+Y <- Y + 1
+IF Z_JUMP != 0 GOTO C

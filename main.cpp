@@ -10,24 +10,41 @@
 #include <stdlib.h>
 
 int main(int argc, char* argv[]){
+
+    Parser parser;
+
     bool verbose = false;
 
-    for(int i=0; i<argc; i++){
+    vector<int> inputs;
+    vector<Instrucao> program;
+    unordered_map<string, int> label_map;
+
+    for(int i=1; i<argc; i++){
         string teste = argv[i];
         if(teste == "-v"){
             verbose = true;
+        }else{
+            inputs.push_back(atoi(argv[i]));    
+            cout << "input: " << argv[i] << "\n";
         }
+
     }
 
     if(verbose){
         cout << "boleando verbose eh true\n";
     }
 
-    vector<Instrucao> program;
+   
 
-    unordered_map<string, int> label_map;
+    parser.transf_programa(program, label_map);
 
-    transf_programa(program, label_map);
+    Interpretador interpretador;
+
+    interpretador.inicia_memoria(inputs);
     
+    int resultado_y = interpretador.run(program, label_map, verbose);
+    std::cout << "Y = " << resultado_y << "\n";
+
+
     return 0;
 }
