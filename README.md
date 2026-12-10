@@ -1,8 +1,8 @@
-# compilador-linguagem-l
+# Compilador para a Linguagem L
 Compilador e Interpretador em C++ para a Linguagem L, linguagem formal de Teoria da Computação para funções computáveis baseada no livro Computability, Complexity, and Languages.
 
 
-## como executa
+## Como executar:
 
 Faça um programa na linguagem L e deixe salvo na pasta do projeto em txt.
 O repositório já vem com 3 códigos: multiplicacao, soma e subtracao para testes.
@@ -29,4 +29,4 @@ No Linux:
 
 No Windows:
 
-`Get-Content testes/soma.txt | ./programa -v 10 9`
+`Get-Content testes/soma.txt | ./programa 10 9`
