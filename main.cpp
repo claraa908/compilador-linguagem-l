@@ -13,7 +13,7 @@ int main(int argc, char* argv[]){
 
     Parser parser;
 
-    bool verbose = false;
+    bool snapshots = false;
 
     vector<int> inputs;
     vector<Instrucao> program;
@@ -22,7 +22,7 @@ int main(int argc, char* argv[]){
     for(int i=1; i<argc; i++){
         string teste = argv[i];
         if(teste == "-v"){
-            verbose = true;
+            snapshots = true;
         }else{
             inputs.push_back(atoi(argv[i]));    
             cout << "input: " << argv[i] << "\n";
@@ -30,8 +30,8 @@ int main(int argc, char* argv[]){
 
     }
 
-    if(verbose){
-        cout << "boleando verbose eh true\n";
+    if(snapshots){
+        cout << "booleano snapshots eh true\n";
     }
 
    
@@ -42,7 +42,7 @@ int main(int argc, char* argv[]){
 
     interpretador.inicia_memoria(inputs);
     
-    int resultado_y = interpretador.run(program, label_map, verbose);
+    int resultado_y = interpretador.run(program, label_map, snapshots);
     std::cout << "Y = " << resultado_y << "\n";
 
 

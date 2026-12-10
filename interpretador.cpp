@@ -56,13 +56,13 @@ void imprime_snapshot(int contador_programa) const{
 }
 
 int run(const vector<Instrucao>& programa, 
-    const unordered_map<string, int>& mapa_rotulos, bool detalhes){
+    const unordered_map<string, int>& mapa_rotulos, bool snapshots){
         int n = (int)programa.size();
         int contador_programa = 1;
 
         while(contador_programa >= 1 && contador_programa <= n){
 
-            if(detalhes == true){
+            if(snapshots == true){
                 imprime_snapshot(contador_programa);
             }
 
@@ -90,7 +90,7 @@ int run(const vector<Instrucao>& programa,
             }
         }
 
-        if(detalhes == true){
+        if(snapshots == true){
             imprime_snapshot(n+1);
         }    
 
