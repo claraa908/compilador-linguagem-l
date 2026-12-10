@@ -22,7 +22,6 @@ class Parser{
 
     Instrucao transf_linha(const string& s){
         Instrucao inst;
-        inst.linha_codigo = trim(s);
         string line = trim(s);
 
         if(!line.empty() && line[0] == '['){

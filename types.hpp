@@ -11,6 +11,5 @@ struct Instrucao{
     string var;
     string rotulo;
     string rotulo_alvo;
-    string linha_codigo;
 };
 #endif
