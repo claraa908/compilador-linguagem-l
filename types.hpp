@@ -1,0 +1,16 @@
+#ifndef TYPE_HPP
+#define TYPE_HPP
+#include <string>
+
+using namespace std;
+
+enum class Op {INC, DEC, IFD};
+
+struct Instrucao{
+    Op tipo;
+    string var;
+    string rotulo;
+    string rotulo_alvo;
+    string linha_codigo;
+};
+#endif
