@@ -29,4 +29,4 @@ No Linux:
 
 No Windows:
 
-`Get-Content testes/soma.txt | ./programa -v 10 9`
+`Get-Content testes/soma.txt | ./programa 10 9`
