@@ -24,6 +24,7 @@ class Parser{
         Instrucao inst;
         string line = trim(s);
 
+        // [A] V <- V + 1
         if(!line.empty() && line[0] == '['){
             size_t fecho = line.find("]");
             if(fecho != string::npos){
@@ -32,6 +33,9 @@ class Parser{
             }
         }
 
+        //V <- V + 1
+        //V <- V - 1
+        //IF V != 0 GOTO A
         if(line.find("+") != string::npos){
             inst.tipo = Op::INC;
             stringstream ss(line);
