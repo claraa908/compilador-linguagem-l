@@ -13,8 +13,20 @@ O repositório já vem com 3 códigos: multiplicacao, soma e subtracao para test
 Depois você coloca seus parâmetros e o código referente.
 Pode usar a flag -v para ver o código sendo processado.
 
+No Linux:
+
 `./programa -v 10 9 < testes/soma.txt`
+
+No Windows:
+
+`Get-Content testes/soma.txt | ./programa -v 10 9`
 
 Ou assim para uma saída mais simples.
 
+No Linux:
+
 `./programa 10 9 < testes/soma.txt`
+
+No Windows:
+
+`Get-Content testes/soma.txt | ./programa -v 10 9`
